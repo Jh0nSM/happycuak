@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños! 🦆🎂</title>
+    <meta name="description" content="Una página especial de cumpleaños con temática de pato">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;900&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Duck Rain Container -->
+    <div class="duck-rain" id="duckRain"></div>
+
+    <!-- Floating Music Control -->
+    <button id="musicToggle" class="music-toggle" title="Reproducir / Pausar música">
+        <span class="music-wave">
+            <span></span><span></span><span></span><span></span>
+        </span>
+    </button>
+
+    <!-- Background Audio (SINGLE element, never destroyed) -->
+    <audio id="bgMusic" loop preload="auto">
+        <source src="audio/CUMPLEAÑOS FELIZ - Parchís HD (1981).mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ==========================================
+         SCREEN 1: PORTADA
+         ========================================== -->
+    <div class="screen screen-portada active" id="screenPortada">
+        <div class="portada-container">
+            <div class="portada-top">
+                <div class="duck-emojis-top">🦆🎈🎂🎈🦆</div>
+                <h1 class="title">¡Feliz<br><span class="highlight">Cumpleaños!</span> 🦆</h1>
+                <p class="subtitle">¡Que tengas un día cua-cua-cualquiera, sino espectacular!</p>
+            </div>
+
+            <div class="image-container">
+                <img src="cute_birthday_duck.png" alt="Pato de cumpleaños" class="duck-image" id="duckImg">
+                <div class="glow"></div>
+            </div>
+
+            <div class="interactive-section">
+                <button id="goToDedicatoria" class="primary-btn">
+                    <span>¡Cua cua cua!</span>
+                    <span class="btn-icon">🦆🎉</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         SCREEN 2: DEDICATORIA
+         ========================================== -->
+    <div class="screen screen-dedicatoria" id="screenDedicatoria">
+        <!-- Back button -->
+        <button class="back-btn" id="goToPortada">
+            <span>←</span> <span>🦆</span>
+        </button>
+
+        <div class="split-layout">
+            <!-- LEFT: Text -->
+            <div class="split-left">
+                <div class="dedication-scroll">
+                    <div class="dedication-header">
+                        <span class="dedication-duck">🦆</span>
+                        <h1 class="dedication-title">Para ti, mi amor</h1>
+                        <span class="dedication-duck">🦆</span>
+                    </div>
+
+                    <div class="dedication-text">
+                        <p>Hoy es un día muy especial, y no solo porque el calendario lo dice, sino porque hoy celebramos la existencia de la persona más increíble que he conocido en mi vida. Cada día que pasa a tu lado es un regalo, y hoy quiero que sepas lo mucho que significas para mí. Desde el primer momento en que te vi, supe que eras alguien diferente, alguien que cambiaría mi mundo por completo, y no me equivoqué ni un poquito.</p>
+
+                        <p>Recuerdo cada instante que hemos vivido juntos como si fuera ayer. Las risas compartidas, los paseos por la ciudad, esos momentos en los que el tiempo parecía detenerse solo para nosotros. Cada foto que tenemos juntos guarda una historia, un pedacito de nuestro amor que va creciendo día a día. Y es que contigo todo se siente diferente, todo se siente más bonito, más cálido, más real.</p>
+
+                        <p>Eres como un rayo de sol en los días nublados, esa melodía que se queda en mi cabeza y me hace sonreír sin motivo. Tu risa es mi sonido favorito en todo el universo, y tu sonrisa es la cosa más hermosa que mis ojos han tenido el privilegio de ver. No hay paisaje en el mundo que se compare con la belleza de tu cara cuando estás feliz, y haré todo lo que esté en mis manos para que siempre estés así.</p>
+
+                        <p>Hoy quiero agradecerte por cada momento que hemos pasado juntos. Por las aventuras, por los viajes, por las noches de películas, por las conversaciones infinitas, por los silencios cómodos, por los abrazos que curan todo, por los besos que me hacen sentir que todo está bien en el mundo. Gracias por ser mi compañera, mi confidente, mi mejor amiga, mi todo.</p>
+
+                        <p>A veces me pregunto qué hice para merecer a alguien tan maravillosa como tú, y la verdad es que no encuentro respuesta, pero estoy infinitamente agradecido con la vida por haberte puesto en mi camino. Eres la clase de persona que hace que los demás quieran ser mejores, que inspira con su bondad, con su fortaleza, con esa luz que llevas dentro y que ilumina a todos los que te rodean.</p>
+
+                        <p>En este nuevo año de vida que comienzas, quiero pedirle al universo que te llene de bendiciones, que cada día sea mejor que el anterior, que tus sueños se hagan realidad uno a uno, que nunca te falte motivo para sonreír. Pero sobre todo, quiero que sepas que yo estaré ahí, siempre, en cada paso, en cada logro, en cada caída, para tomarte de la mano y recordarte lo increíble que eres.</p>
+
+                        <p>Tú eres esa persona que llega una vez en la vida, esa que te cambia la perspectiva de todo, esa que te enseña lo que realmente significa amar. Y yo aprendo algo nuevo de ti cada día: aprendo paciencia, aprendo ternura, aprendo lo que es querer a alguien con todo el corazón, sin reservas, sin condiciones, simplemente porque no se puede hacer de otra manera cuando se trata de ti.</p>
+
+                        <p>Quiero que este cumpleaños sea especial para ti, que sientas en cada rincón de tu corazón lo mucho que te amo. Que sepas que no hay distancia, ni tiempo, ni circunstancia que pueda cambiar lo que siento por ti. Este amor es de esos que no se acaban, que crecen, que se fortalecen, que se vuelven más bonitos con el tiempo, como el buen vino, como las mejores historias.</p>
+
+                        <p>Cada foto en este carrusel es un recordatorio de los momentos increíbles que hemos vivido, y sé que nos quedan millones más por crear. Quiero seguir coleccionando recuerdos contigo, quiero seguir descubriendo el mundo a tu lado, quiero seguir siendo la razón de tu sonrisa así como tú eres la razón de la mía.</p>
+
+                        <p>Así que hoy, en tu día, levanto mi corazón y te digo: feliz cumpleaños, mi amor. Feliz cumpleaños a la mujer que me hace el hombre más afortunado del mundo. Feliz cumpleaños a mi patita favorita 🦆, a la dueña de mis suspiros, a la protagonista de mis sueños. Que este año esté lleno de amor, de risas, de éxitos y de toda la felicidad que te mereces, que es toda la del mundo.</p>
+
+                        <p>Te amo hoy, te amaré mañana y te amaré siempre. Feliz cumpleaños, mi vida. 💛🦆🎂</p>
+                    </div>
+
+                    <div class="dedication-footer">
+                        <span>Con todo mi amor 💛</span>
+                        <div class="footer-ducks">🦆🦆🦆</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: Carousel -->
+            <div class="split-right">
+                <div class="carousel-wrapper">
+                    <h2 class="carousel-title">Nuestros Momentos 📸</h2>
+
+                    <div class="carousel-container" id="carouselContainer">
+                        <div class="carousel-track" id="carouselTrack">
+                            <div class="carousel-slide"><img src="fotos/330f5762-8425-4196-b58e-794fb139a65c.jpg" alt="Momento 1"></div>
+                            <div class="carousel-slide"><img src="fotos/38f15ed4-cba4-4cb2-bb8c-e6dd44dfaf32.jpg" alt="Momento 2"></div>
+                            <div class="carousel-slide"><img src="fotos/3f0a1c54-f6f1-4709-8f4b-73d55c7628f9.jpg" alt="Momento 3"></div>
+                            <div class="carousel-slide"><img src="fotos/4a165981-6997-42e9-a777-e3a78c479617.jpg" alt="Momento 4"></div>
+                            <div class="carousel-slide"><img src="fotos/B91270FB-759A-4485-87A2-84EE184948F0.JPG" alt="Momento 5"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_0316.jpg" alt="Momento 6"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_1105.PNG" alt="Momento 7"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_1415.JPG" alt="Momento 8"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_1462.JPG" alt="Momento 9"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_1589.jpg" alt="Momento 10"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_1943.jpg" alt="Momento 11"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_2045.jpg" alt="Momento 12"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_2092.jpg" alt="Momento 13"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_2512.jpg" alt="Momento 14"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_2610.jpg" alt="Momento 15"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_3020.jpg" alt="Momento 16"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_3022.jpg" alt="Momento 17"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_3064.jpg" alt="Momento 18"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_3146.JPG" alt="Momento 19"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_3218.jpg" alt="Momento 20"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_3253.jpg" alt="Momento 21"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_4156.jpg" alt="Momento 22"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_4350.jpg" alt="Momento 23"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_4371.jpg" alt="Momento 24"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_4742.jpg" alt="Momento 25"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_4750.jpg" alt="Momento 26"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_4812.JPG" alt="Momento 27"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_4938.JPG" alt="Momento 28"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_4998.jpg" alt="Momento 29"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_5746.jpg" alt="Momento 30"></div>
+                            <div class="carousel-slide"><img src="fotos/IMG_6667.jpg" alt="Momento 31"></div>
+                            <div class="carousel-slide"><img src="fotos/d02e847c-e7bf-42dc-a030-57dfed6baea0.jpg" alt="Momento 32"></div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-controls">
+                        <button class="carousel-btn carousel-prev" id="carouselPrev">&#10094;</button>
+                        <div class="carousel-counter" id="carouselCounter">1 / 32</div>
+                        <button class="carousel-btn carousel-next" id="carouselNext">&#10095;</button>
+                    </div>
+
+                    <div class="carousel-dots" id="carouselDots"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
